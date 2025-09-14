@@ -1,0 +1,6 @@
+[submodule "sales-management-frontend"]
+	path = sales-management-frontend
+	url = git@github.com:lucasGomes01/sales-management-frontend.git
+[submodule "sales-management-backend"]
+	path = sales-management-backend
+	url = git@github.com:lucasGomes01/sales-management-backend.git
